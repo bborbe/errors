@@ -9,6 +9,10 @@ Please choose versions by [Semantic Versioning](http://semver.org/).
 * PATCH version when you make backwards-compatible bug fixes.
 
 
+## Unreleased
+
+- chore: update github.com/onsi/ginkgo/v2 to v2.35.0
+
 ## v1.7.1
 
 - chore: remove stale vulnerability ignore IDs that no longer apply
